@@ -90,3 +90,4 @@ func main() {
 
 	router.Run(":8080")
 }
+//In this Todo app, we've defined a Todo struct and created routes for creating, reading, updating, and deleting Todo items. The routes interact with the SQLite database to perform CRUD operations.
